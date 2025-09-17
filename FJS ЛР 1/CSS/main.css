@@ -1,0 +1,156 @@
+
+body { 
+    padding: 0;
+    margin: 0;
+    background: #fef9f4; 
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+
+.navbar {
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-link, .navbar-brand {
+    color: #fff !important;
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    color: #ffeaa7 !important;
+}
+
+
+.header {
+    position: relative;
+    background-image: url('../images/header-background.jpg'); 
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 70px; 
+}
+
+.overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 1;
+}
+
+.header-content {
+    position: relative;
+    z-index: 2;
+}
+
+.description h1 {
+    color: #ffd700;
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.description p {
+    color: #fff;
+    font-size: 1.3rem;
+    line-height: 1.5;
+    max-width: 600px;
+    margin: 0 auto 1.5rem;
+}
+
+.description button {
+    border: none;
+    background: #ff7f50;
+    border-radius: 25px;
+    padding: 0.8rem 2rem;
+    font-size: 1.1rem;
+    color: #fff;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.description button:hover {
+    background: #ffd700;
+    color: #333;
+    transform: scale(1.05);
+}
+
+
+.features {
+    margin: 5em auto;
+    padding: 1em;
+}
+
+.feature-title {
+    color: #ff7f50;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.features img {
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    margin-bottom: 16px;
+}
+
+.features p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+
+.features .form-control,
+.features input,
+.features textarea {
+    border-radius: 20px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ff7f50;
+}
+
+.features .btn {
+    background-color: #ffd700;
+    border: none;
+    color: #333;
+    font-weight: bold;
+    padding: 0.8rem 2rem;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.features .btn:hover {
+    background-color: #ff7f50;
+    color: #fff;
+}
+
+
+.page-footer {
+    background-color: #ff7f50;
+    color: #fff;
+    padding: 60px 0 30px;
+    text-align: center;
+}
+
+.page-footer a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.page-footer a:hover {
+    color: #ffd700;
+}
